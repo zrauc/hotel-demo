@@ -1,0 +1,129 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#F6F1E7">
+  <meta name="description" content="A welcoming place to stay, made for slow mornings and memorable journeys.">
+  <title>Homestay Demo</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="client.js" defer></script>
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header" id="top">
+    <a class="wordmark" href="#top" aria-label="Home">
+      <img class="brand-logo" data-logo alt="Property logo">
+      <span data-property-name></span>
+    </a>
+    <a class="header-contact" data-whatsapp target="_blank" rel="noopener noreferrer">Plan your stay <span aria-hidden="true">↗</span></a>
+  </header>
+
+  <main>
+    <section class="hero" aria-labelledby="hero-title">
+      <img class="hero-image" data-hero-image alt="A view of the property and its surroundings">
+      <div class="hero-shade" aria-hidden="true"></div>
+      <div class="hero-content">
+        <p class="eyebrow hero-location" data-property-meta></p>
+        <h1 id="hero-title" data-tagline></h1>
+        <a class="button button-light" data-whatsapp target="_blank" rel="noopener noreferrer">Ask about your dates <span aria-hidden="true">↗</span></a>
+      </div>
+      <span class="hero-caption" data-property-name></span>
+    </section>
+
+    <section class="content-section about-section" id="about" aria-labelledby="about-title">
+      <div class="section-inner about-layout">
+        <p class="eyebrow">A place to settle in</p>
+        <div>
+          <h2 id="about-title">A little more <em>like home.</em></h2>
+          <p class="body-copy" data-about></p>
+        </div>
+      </div>
+    </section>
+
+    <section class="content-section rooms-section tinted" id="rooms" aria-labelledby="rooms-title">
+      <div class="section-inner">
+        <div class="section-heading">
+          <p class="eyebrow">Rest well</p>
+          <h2 id="rooms-title">Rooms &amp; stays</h2>
+        </div>
+        <div class="room-grid" data-rooms></div>
+      </div>
+    </section>
+
+    <section class="content-section amenities-section" id="amenities" aria-labelledby="amenities-title">
+      <div class="section-inner amenity-layout">
+        <div class="section-heading">
+          <p class="eyebrow">Thoughtful details</p>
+          <h2 id="amenities-title">The little things</h2>
+        </div>
+        <div class="amenity-content">
+          <ul class="amenity-list" data-amenities></ul>
+          <div class="times" data-times>
+            <div class="time-item" data-checkin-row><span>Check in</span><strong data-checkin></strong></div>
+            <div class="time-item" data-checkout-row><span>Check out</span><strong data-checkout></strong></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="content-section gallery-section tinted" id="gallery" aria-labelledby="gallery-title">
+      <div class="section-inner">
+        <div class="section-heading">
+          <p class="eyebrow">A glimpse of the good life</p>
+          <h2 id="gallery-title">Around the house</h2>
+        </div>
+        <div class="gallery-grid" data-gallery></div>
+      </div>
+    </section>
+
+    <section class="content-section nearby-section" id="nearby" aria-labelledby="nearby-title">
+      <div class="section-inner nearby-layout">
+        <div class="section-heading">
+          <p class="eyebrow">Step outside</p>
+          <h2 id="nearby-title">Worth a wander</h2>
+        </div>
+        <ul class="nearby-list" data-nearby></ul>
+      </div>
+    </section>
+
+    <section class="content-section reviews-section tinted" id="reviews" aria-labelledby="reviews-title">
+      <div class="section-inner">
+        <div class="section-heading">
+          <p class="eyebrow">Kind words from guests</p>
+          <h2 id="reviews-title">Stories from the stay</h2>
+        </div>
+        <div class="review-grid" data-reviews></div>
+      </div>
+    </section>
+
+    <section class="content-section find-section" id="find-us" aria-labelledby="find-title">
+      <div class="section-inner find-layout">
+        <div class="section-heading">
+          <p class="eyebrow">Come find us</p>
+          <h2 id="find-title">A warm welcome awaits</h2>
+        </div>
+        <div class="find-details">
+          <p class="address" data-address></p>
+          <a data-email></a>
+          <a data-instagram target="_blank" rel="noopener noreferrer"></a>
+          <a class="button button-dark" data-directions target="_blank" rel="noopener noreferrer">Get directions <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="footer-top" href="#top">Back to the beginning ↑</a>
+    <p>Demo by Vine Studio</p>
+  </footer>
+
+  <nav class="mobile-bar" aria-label="Quick contact">
+    <a data-call>Call</a>
+    <a data-whatsapp target="_blank" rel="noopener noreferrer">WhatsApp</a>
+    <a data-directions target="_blank" rel="noopener noreferrer">Directions</a>
+  </nav>
+</body>
+</html>
